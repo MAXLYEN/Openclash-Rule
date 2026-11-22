@@ -4,6 +4,10 @@ payload:
   - DOMAIN-SUFFIX,v1.uhdgo.com
   - DOMAIN-SUFFIX,v1-vod1.uhdnow.com
   - DOMAIN-SUFFIX,v1-vod2.uhdnow.com
+  - DOMAIN-SUFFIX,www.uhdnow.com
+  - DOMAIN-SUFFIX,smart.uhdnow.com
+  - DOMAIN-SUFFIX,speed.uhdnow.com
+  - DOMAIN-SUFFIX,uhdnow.online
   - DOMAIN-SUFFIX,uhdnow.com
   - DOMAIN-SUFFIX,uhdgo.com
   - DOMAIN-SUFFIX,jable.tv
