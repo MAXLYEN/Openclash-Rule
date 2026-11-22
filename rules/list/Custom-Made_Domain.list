@@ -9,10 +9,16 @@
 DOMAIN,origin-a.akamaihd.net
 # 以下迁自路由器 OpenClash 覆写规则（2026-10-11），走向与覆写一致（原在 AU_Domain，被覆写压住）
 #UHD
+#观影地址
 DOMAIN-SUFFIX,v1.uhdnow.com
 DOMAIN-SUFFIX,v1.uhdgo.com
 DOMAIN-SUFFIX,v1-vod1.uhdnow.com
 DOMAIN-SUFFIX,v1-vod2.uhdnow.com
+#官网地址
+DOMAIN-SUFFIX,www.uhdnow.com
+DOMAIN-SUFFIX,smart.uhdnow.com
+DOMAIN-SUFFIX,speed.uhdnow.com
+DOMAIN-SUFFIX,uhdnow.online
 DOMAIN-SUFFIX,uhdnow.com
 DOMAIN-SUFFIX,uhdgo.com
 #Other
