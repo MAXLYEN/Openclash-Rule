@@ -1,5 +1,9 @@
 payload:
   - DOMAIN,origin-a.akamaihd.net
+  - DOMAIN-SUFFIX,v1.uhdnow.com
+  - DOMAIN-SUFFIX,v1.uhdgo.com
+  - DOMAIN-SUFFIX,v1-vod1.uhdnow.com
+  - DOMAIN-SUFFIX,v1-vod2.uhdnow.com
   - DOMAIN-SUFFIX,uhdnow.com
   - DOMAIN-SUFFIX,uhdgo.com
   - DOMAIN-SUFFIX,jable.tv
