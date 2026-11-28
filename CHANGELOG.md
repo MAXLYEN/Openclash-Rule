@@ -6,6 +6,12 @@
 
 ---
 
+## 2026-11-27
+
+- `US_Domain` 补齐 AWS 全球官方域名规则（参考 `v2fly/domain-list-community` `data/aws`，排除中国区 `aws-cn` / `amazonaws-china.com`），统一走 `USNet`：
+  - 新增 `.aws` 品牌顶级域（`DOMAIN-SUFFIX,aws`，覆盖 `signin.aws`、`api.aws`、`repost.aws` 等）、`amazonaws.com/.net/.org/.biz/.co.uk/.info/.tv`、`amazonwebservices.com`、`awsapps.com`、`awsstatic.com`、`aws.amazon.com`、`aws.a2z.com`、`aws.com`、`aws.dev`、`amazoncognito.com`、`amazonses.com`、`amazonworkdocs.com`、`amplifyapp.com`、`amplifyframework.com`、`awsapprunner.com`、`awsglobalaccelerator.com`、`awstrack.me`、`awswaf.com`、`cloudfront.com/.net`、`elasticbeanstalk.com`、`amzndns.*` 等 50 条精确 `DOMAIN-SUFFIX`
+  - 原 `US_Domain` 中 12 条 Amazon Q Developer 专用端点由 `dedupe.py --apply` 自动标为 `[已停用-冗余]`（已由上方的 `amazonaws.com` / `amazonwebservices.com` / `aws` 同组覆盖）
+
 ## 2026-11-19
 
 - 扩充 `US_Domain` 的支付中转、金融基础设施及美国主流金融机构规则（均走 `USNet`）：

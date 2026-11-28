@@ -1,9 +1,9 @@
 # NAME: US_Domain
-# UPDATED: 2026-11-19
-# DOMAIN: 16
-# DOMAIN-SUFFIX: 164
+# UPDATED: 2026-11-27
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 214
 # DOMAIN-KEYWORD: 25
-# TOTAL: 205
+# TOTAL: 243
 #美洲分流
 #娱乐生活
 # [已停用-范围过宽] DOMAIN-KEYWORD,tubi  ← 会命中 tubiaoxiu.com 等；改为上游 v2fly tubi 列表的域名
@@ -246,19 +246,71 @@ DOMAIN-SUFFIX,blackbox.ai
 DOMAIN-SUFFIX,pieces.app
 # Trae 国际版按当前统一 AI 编程平台出口要求改为 USNet；中国站 trae.com.cn 不改
 DOMAIN-SUFFIX,trae.ai
-# Amazon Q Developer 官方专用接口及代码扫描/转换存储桶；共享 AWS 登录域名不收录
-DOMAIN,codewhisperer.us-east-1.amazonaws.com
-DOMAIN,q.us-east-1.amazonaws.com
-DOMAIN,q.eu-central-1.amazonaws.com
-DOMAIN,idetoolkits-hostedfiles.amazonaws.com
-DOMAIN,idetoolkits.amazonwebservices.com
-DOMAIN,q-developer-integration.us-east-1.api.aws
-DOMAIN,aws-toolkit-language-servers.amazonaws.com
-DOMAIN,aws-language-servers.us-east-1.amazonaws.com
-DOMAIN,amazonq-code-scan-us-east-1-29121b44f7b.s3.amazonaws.com
-DOMAIN,amazonq-code-scan-eu-central-1-9374e402cc5.s3.amazonaws.com
-DOMAIN,amazonq-code-transformation-us-east-1-c6160f047e0.s3.amazonaws.com
-DOMAIN,amazonq-code-transformation-eu-central-1-a0a89cc2b94.s3.amazonaws.com
+# AWS 全球服务（参考 v2fly/domain-list-community data/aws，不含中国区 aws-cn / amazonaws-china.com）
+# 注：aws.amazon.com / awsstatic 等由更靠前的 ⑧ 区 Amazon_Domain（Shopping Platform，默认 USNet）优先命中
+DOMAIN-SUFFIX,aws
+DOMAIN-SUFFIX,acmvalidations.com
+DOMAIN-SUFFIX,acmvalidationsaws.com
+DOMAIN-SUFFIX,aesworkshops.com
+DOMAIN-SUFFIX,amazonaws.biz
+DOMAIN-SUFFIX,amazonaws.co.uk
+DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,amazonaws.info
+DOMAIN-SUFFIX,amazonaws.net
+DOMAIN-SUFFIX,amazonaws.org
+DOMAIN-SUFFIX,amazonaws.tv
+DOMAIN-SUFFIX,amazoncognito.com
+DOMAIN-SUFFIX,amazonses.com
+DOMAIN-SUFFIX,amazonwebservices.com
+DOMAIN-SUFFIX,amazonworkdocs.com
+DOMAIN-SUFFIX,amplifyapp.com
+DOMAIN-SUFFIX,amplifyframework.com
+DOMAIN-SUFFIX,aws-iot-hackathon.com
+DOMAIN-SUFFIX,aws.a2z.com
+DOMAIN-SUFFIX,aws.amazon.com
+DOMAIN-SUFFIX,aws.com
+DOMAIN-SUFFIX,aws.dev
+DOMAIN-SUFFIX,awsapprunner.com
+DOMAIN-SUFFIX,awsapps.com
+DOMAIN-SUFFIX,awsautopilot.com
+DOMAIN-SUFFIX,awsautoscaling.com
+DOMAIN-SUFFIX,awsbraket.com
+DOMAIN-SUFFIX,awscommandlineinterface.com
+DOMAIN-SUFFIX,awsedstart.com
+DOMAIN-SUFFIX,awseducate.com
+DOMAIN-SUFFIX,awseducate.net
+DOMAIN-SUFFIX,awseducate.org
+DOMAIN-SUFFIX,awsglobalaccelerator.com
+DOMAIN-SUFFIX,awsloft-johannesburg.com
+DOMAIN-SUFFIX,awsloft-stockholm.com
+DOMAIN-SUFFIX,awssecworkshops.com
+DOMAIN-SUFFIX,awsstatic.com
+DOMAIN-SUFFIX,awsthinkbox.com
+DOMAIN-SUFFIX,awstrack.me
+DOMAIN-SUFFIX,awswaf.com
+DOMAIN-SUFFIX,cdkworkshop.com
+DOMAIN-SUFFIX,cloudfront.com
+DOMAIN-SUFFIX,cloudfront.net
+DOMAIN-SUFFIX,containersonaws.com
+DOMAIN-SUFFIX,elasticbeanstalk.com
+DOMAIN-SUFFIX,thinkboxsoftware.com
+DOMAIN-SUFFIX,amzndns.co.uk
+DOMAIN-SUFFIX,amzndns.com
+DOMAIN-SUFFIX,amzndns.net
+DOMAIN-SUFFIX,amzndns.org
+# Amazon Q Developer 官方专用接口及代码扫描/转换存储桶（上方已收齐 AWS 全域后由 dedupe 自动管理冗余）
+# [已停用-冗余] DOMAIN,codewhisperer.us-east-1.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,q.us-east-1.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,q.eu-central-1.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,idetoolkits-hostedfiles.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,idetoolkits.amazonwebservices.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,q-developer-integration.us-east-1.api.aws  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,aws-toolkit-language-servers.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,aws-language-servers.us-east-1.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,amazonq-code-scan-us-east-1-29121b44f7b.s3.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,amazonq-code-scan-eu-central-1-9374e402cc5.s3.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,amazonq-code-transformation-us-east-1-c6160f047e0.s3.amazonaws.com  ← 文件内被 US_Domain 包含
+# [已停用-冗余] DOMAIN,amazonq-code-transformation-eu-central-1-a0a89cc2b94.s3.amazonaws.com  ← 文件内被 US_Domain 包含
 # 百炼美国地域独立 API
 DOMAIN,dashscope-us.aliyuncs.com
 DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com

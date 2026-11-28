@@ -186,18 +186,56 @@ payload:
   - DOMAIN-SUFFIX,blackbox.ai
   - DOMAIN-SUFFIX,pieces.app
   - DOMAIN-SUFFIX,trae.ai
-  - DOMAIN,codewhisperer.us-east-1.amazonaws.com
-  - DOMAIN,q.us-east-1.amazonaws.com
-  - DOMAIN,q.eu-central-1.amazonaws.com
-  - DOMAIN,idetoolkits-hostedfiles.amazonaws.com
-  - DOMAIN,idetoolkits.amazonwebservices.com
-  - DOMAIN,q-developer-integration.us-east-1.api.aws
-  - DOMAIN,aws-toolkit-language-servers.amazonaws.com
-  - DOMAIN,aws-language-servers.us-east-1.amazonaws.com
-  - DOMAIN,amazonq-code-scan-us-east-1-29121b44f7b.s3.amazonaws.com
-  - DOMAIN,amazonq-code-scan-eu-central-1-9374e402cc5.s3.amazonaws.com
-  - DOMAIN,amazonq-code-transformation-us-east-1-c6160f047e0.s3.amazonaws.com
-  - DOMAIN,amazonq-code-transformation-eu-central-1-a0a89cc2b94.s3.amazonaws.com
+  - DOMAIN-SUFFIX,aws
+  - DOMAIN-SUFFIX,acmvalidations.com
+  - DOMAIN-SUFFIX,acmvalidationsaws.com
+  - DOMAIN-SUFFIX,aesworkshops.com
+  - DOMAIN-SUFFIX,amazonaws.biz
+  - DOMAIN-SUFFIX,amazonaws.co.uk
+  - DOMAIN-SUFFIX,amazonaws.com
+  - DOMAIN-SUFFIX,amazonaws.info
+  - DOMAIN-SUFFIX,amazonaws.net
+  - DOMAIN-SUFFIX,amazonaws.org
+  - DOMAIN-SUFFIX,amazonaws.tv
+  - DOMAIN-SUFFIX,amazoncognito.com
+  - DOMAIN-SUFFIX,amazonses.com
+  - DOMAIN-SUFFIX,amazonwebservices.com
+  - DOMAIN-SUFFIX,amazonworkdocs.com
+  - DOMAIN-SUFFIX,amplifyapp.com
+  - DOMAIN-SUFFIX,amplifyframework.com
+  - DOMAIN-SUFFIX,aws-iot-hackathon.com
+  - DOMAIN-SUFFIX,aws.a2z.com
+  - DOMAIN-SUFFIX,aws.amazon.com
+  - DOMAIN-SUFFIX,aws.com
+  - DOMAIN-SUFFIX,aws.dev
+  - DOMAIN-SUFFIX,awsapprunner.com
+  - DOMAIN-SUFFIX,awsapps.com
+  - DOMAIN-SUFFIX,awsautopilot.com
+  - DOMAIN-SUFFIX,awsautoscaling.com
+  - DOMAIN-SUFFIX,awsbraket.com
+  - DOMAIN-SUFFIX,awscommandlineinterface.com
+  - DOMAIN-SUFFIX,awsedstart.com
+  - DOMAIN-SUFFIX,awseducate.com
+  - DOMAIN-SUFFIX,awseducate.net
+  - DOMAIN-SUFFIX,awseducate.org
+  - DOMAIN-SUFFIX,awsglobalaccelerator.com
+  - DOMAIN-SUFFIX,awsloft-johannesburg.com
+  - DOMAIN-SUFFIX,awsloft-stockholm.com
+  - DOMAIN-SUFFIX,awssecworkshops.com
+  - DOMAIN-SUFFIX,awsstatic.com
+  - DOMAIN-SUFFIX,awsthinkbox.com
+  - DOMAIN-SUFFIX,awstrack.me
+  - DOMAIN-SUFFIX,awswaf.com
+  - DOMAIN-SUFFIX,cdkworkshop.com
+  - DOMAIN-SUFFIX,cloudfront.com
+  - DOMAIN-SUFFIX,cloudfront.net
+  - DOMAIN-SUFFIX,containersonaws.com
+  - DOMAIN-SUFFIX,elasticbeanstalk.com
+  - DOMAIN-SUFFIX,thinkboxsoftware.com
+  - DOMAIN-SUFFIX,amzndns.co.uk
+  - DOMAIN-SUFFIX,amzndns.com
+  - DOMAIN-SUFFIX,amzndns.net
+  - DOMAIN-SUFFIX,amzndns.org
   - DOMAIN,dashscope-us.aliyuncs.com
   - DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
   - DOMAIN-SUFFIX,meta.ai
