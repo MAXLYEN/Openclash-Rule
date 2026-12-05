@@ -6,6 +6,12 @@
 
 ---
 
+## 2026-12-05（二）
+
+- 菲律宾规则迁移第二步：Openclash-Config v2.32（`5e1eb72`）已把 `PH_Domain` 排在 `SG_Domain` 之后、`US_Domain` / `JP_Domain` 之前，`JP_Domain` 删除已迁到 `PH_Domain` 的 11 条菲律宾条目及其注释
+- 按线上 V2 规则链模拟：11 条全部首命中 `PH_Domain`（PHNet），包括原先被 `US_Domain` `amazonaws.com` 截走的 GCash S3 主机；`mexc`、`csftr`、`tokenpocket` 等留在 JP 的条目仍走 JPNet
+- 用户确认 `csftr`、`split`、`vbank`、`nextbank`、`tpwallet`、`tokenpocket`、`pst.net` 留在 `JP_Domain`，`.ph` 通用后缀不加
+
 ## 2026-12-05
 
 - 新建 `PH_Domain` / `PH_IP`（后者为构建自动补的空占位），供 Openclash-Config 新增的菲律宾出口组（菲律宾住宅 SOCKS5 落地）引用，须排在 `JP_Domain` 之前。由 server-inventory 会话转达用户要求：菲律宾分流改走新的 PH 节点

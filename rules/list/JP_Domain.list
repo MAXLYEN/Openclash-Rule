@@ -1,9 +1,8 @@
 # NAME: JP_Domain
-# UPDATED: 2026-09-26
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 157
-# DOMAIN-KEYWORD: 16
-# TOTAL: 174
+# UPDATED: 2026-12-05
+# DOMAIN-SUFFIX: 152
+# DOMAIN-KEYWORD: 11
+# TOTAL: 163
 #亚洲-日本分流
 DOMAIN-SUFFIX,co.jp
 DOMAIN-SUFFIX,com.jp
@@ -20,32 +19,16 @@ DOMAIN-SUFFIX,dgshen.com
 DOMAIN-SUFFIX,hotbookzone.com
 DOMAIN-SUFFIX,moloco.com
 #虚拟金融
-# 菲律宾条目（Coins.ph、Maya、OwnBank、GCash / Mynt、globe）已复制到 PH_Domain（2026-12-05）。
-# 暂时保留在此，避免 Config 接入 PH_Domain 之前这些域名落到兜底；Config 把 PH_Domain 排在本文件之前后，从这里移除
-# Coins.ph / Coins.xyz —— 主站与 API
-DOMAIN-SUFFIX,coins.ph
-DOMAIN-SUFFIX,coins.xyz
-DOMAIN-SUFFIX,coinsapp.net
-DOMAIN-SUFFIX,coinsph.zendesk.com
-DOMAIN-KEYWORD,k0eilw
-# Maya（菲律宾电子钱包）；如需收窄可改为 DOMAIN-SUFFIX,maya.ph
-DOMAIN-KEYWORD,maya
+# 菲律宾条目（Coins.ph、Maya、OwnBank、GCash / Mynt、globe）已于 2026-12-05 迁至 PH_Domain（PHNet）；以下来源不明的条目经用户确认留在本组
 DOMAIN-KEYWORD,csftr
 # 注意：split 是常见英文单词，存在误匹配风险，如发现无关站点被导向本组可改为精确域名
 DOMAIN-KEYWORD,split
-DOMAIN-KEYWORD,ownbank
-# [已停用-范围过宽] DOMAIN-KEYWORD,gcash  ← 会截走巴西 NG.CASH 的 ngcash 域名；改为下面的 GCash 实际域名（Mynt 的 mynt.xyz 由上一行 mynt 覆盖）
-DOMAIN-SUFFIX,gcash.com
-DOMAIN,m-gcash-com.s3.ap-southeast-1.amazonaws.com
-DOMAIN-KEYWORD,mynt
 DOMAIN-KEYWORD,vbank
 DOMAIN-KEYWORD,nextbank
 DOMAIN-KEYWORD,tpwallet
 DOMAIN-KEYWORD,tokenpocket
 DOMAIN-KEYWORD,jp-tencentclb
 DOMAIN-SUFFIX,pst.net
-#菲律宾运营商
-DOMAIN-KEYWORD,globe
 # ===== Japan Online Services =====
 # Yahoo! JAPAN
 # [已停用-冗余] DOMAIN-SUFFIX,yahoo.co.jp  ← 文件内被 JP_Domain 包含

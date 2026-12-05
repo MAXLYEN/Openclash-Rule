@@ -5,8 +5,8 @@
 # DOMAIN-KEYWORD: 5
 # TOTAL: 11
 # 菲律宾本地服务：电子钱包、加密钱包、数字银行、运营商。
-# 供 Openclash-Config 的菲律宾出口组（PHNet，菲律宾住宅 SOCKS5 落地）引用，须排在 JP_Domain 之前；2026-12-05 从 JP_Domain 拆出。
-# 来源不明、未确认属于菲律宾的条目（csftr、split、vbank、nextbank、tpwallet、tokenpocket、pst.net）仍留在 JP_Domain。
+# 供 Openclash-Config 的菲律宾出口组（PHNet，菲律宾住宅 SOCKS5 落地）引用，须排在 US_Domain、JP_Domain 之前（GCash 的 S3 主机否则会被 US_Domain 的 amazonaws.com 截走）；2026-12-05 从 JP_Domain 迁出。
+# 来源不明的条目（csftr、split、vbank、nextbank、tpwallet、tokenpocket、pst.net）经用户确认留在 JP_Domain；.ph / com.ph 通用后缀不加。
 #虚拟金融
 # Coins.ph / Coins.xyz —— 主站与 API
 DOMAIN-SUFFIX,coins.ph
