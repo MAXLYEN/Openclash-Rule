@@ -8,6 +8,11 @@
 
 ## 2026-12-05
 
+- 新建 `PH_Domain` / `PH_IP`（后者为构建自动补的空占位），供 Openclash-Config 新增的菲律宾出口组（菲律宾住宅 SOCKS5 落地）引用，须排在 `JP_Domain` 之前。由 server-inventory 会话转达用户要求：菲律宾分流改走新的 PH 节点
+  - 从 `JP_Domain` 复制 11 条菲律宾条目：Coins.ph（`coins.ph`、`coins.xyz`、`coinsapp.net`、`coinsph.zendesk.com`、关键字 `k0eilw`）、Maya（关键字 `maya`）、OwnBank（关键字 `ownbank`）、GCash / Mynt（`gcash.com`、`DOMAIN,m-gcash-com.s3.ap-southeast-1.amazonaws.com`、关键字 `mynt`）、菲律宾运营商（关键字 `globe`）；宽关键字与原注释照搬，语义不变
+  - 分两步迁移：本次 `JP_Domain` 中的原条目先保留（只加说明注释，yaml 不变），避免 Config 接入前这些域名落到兜底；Config 把 `PH_Domain` 排在 `JP_Domain` 之前后，再从 `JP_Domain` 移除
+  - 来源不明、未确认属于菲律宾的 `csftr`、`split`、`vbank`、`nextbank`、`tpwallet`、`tokenpocket`、`pst.net` 仍留在 `JP_Domain`；`.ph` / `com.ph` 通用后缀未加入（`telegra.ph`、`archive.ph` 等非菲律宾服务共用该顶级域）
+  - 按 V2 规则链模拟：`m-gcash-com.s3.ap-southeast-1.amazonaws.com` 自 11-27 起已被更早的 `US_Domain` `amazonaws.com` 截走（现走 USNet），`PH_Domain` 须排在 `US_Domain` 之前才能命中
 - `docs/design-notes.md` 刷新统计：规则集 176 → 184 个，平台 86 → 90 个，占位空文件 57 → 59 个
 - 核对 V2 未引用的非空 / 带标记规则集，均为已知项，规则与 Config 均不改动：`UKNet_Domain`、`UKNet_IP`、`Others_Domain` 是冻结 v1 仍在引用的兼容文件；`Steam_CDN_Domain`、`Supercell_Domain` 已全部停用，v1 / V2 均已摘除。设计文档补记后两者不受 `dedupe.py` 管理，解释其「已停用且仍冗余」统计（699）与全库 `[已停用-冗余]` 标记数（703）的差额
 

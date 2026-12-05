@@ -20,6 +20,8 @@ DOMAIN-SUFFIX,dgshen.com
 DOMAIN-SUFFIX,hotbookzone.com
 DOMAIN-SUFFIX,moloco.com
 #虚拟金融
+# 菲律宾条目（Coins.ph、Maya、OwnBank、GCash / Mynt、globe）已复制到 PH_Domain（2026-12-05）。
+# 暂时保留在此，避免 Config 接入 PH_Domain 之前这些域名落到兜底；Config 把 PH_Domain 排在本文件之前后，从这里移除
 # Coins.ph / Coins.xyz —— 主站与 API
 DOMAIN-SUFFIX,coins.ph
 DOMAIN-SUFFIX,coins.xyz

@@ -1,0 +1,27 @@
+# NAME: PH_Domain
+# UPDATED: 2026-12-05
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 5
+# DOMAIN-KEYWORD: 5
+# TOTAL: 11
+# 菲律宾本地服务：电子钱包、加密钱包、数字银行、运营商。
+# 供 Openclash-Config 的菲律宾出口组（PHNet，菲律宾住宅 SOCKS5 落地）引用，须排在 JP_Domain 之前；2026-12-05 从 JP_Domain 拆出。
+# 来源不明、未确认属于菲律宾的条目（csftr、split、vbank、nextbank、tpwallet、tokenpocket、pst.net）仍留在 JP_Domain。
+#虚拟金融
+# Coins.ph / Coins.xyz —— 主站与 API
+DOMAIN-SUFFIX,coins.ph
+DOMAIN-SUFFIX,coins.xyz
+DOMAIN-SUFFIX,coinsapp.net
+DOMAIN-SUFFIX,coinsph.zendesk.com
+DOMAIN-KEYWORD,k0eilw
+# Maya（菲律宾电子钱包）；如需收窄可改为 DOMAIN-SUFFIX,maya.ph
+DOMAIN-KEYWORD,maya
+# OwnBank（菲律宾数字银行）
+DOMAIN-KEYWORD,ownbank
+# GCash / Mynt
+# [已停用-范围过宽] DOMAIN-KEYWORD,gcash  ← 会截走巴西 NG.CASH 的 ngcash 域名；改为下面的 GCash 实际域名（Mynt 的 mynt.xyz 由下面的 mynt 覆盖）
+DOMAIN-SUFFIX,gcash.com
+DOMAIN,m-gcash-com.s3.ap-southeast-1.amazonaws.com
+DOMAIN-KEYWORD,mynt
+#菲律宾运营商
+DOMAIN-KEYWORD,globe
