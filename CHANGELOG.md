@@ -6,6 +6,11 @@
 
 ---
 
+## 2026-12-05
+
+- `docs/design-notes.md` 刷新统计：规则集 176 → 184 个，平台 86 → 90 个，占位空文件 57 → 59 个
+- 核对 V2 未引用的非空 / 带标记规则集，均为已知项，规则与 Config 均不改动：`UKNet_Domain`、`UKNet_IP`、`Others_Domain` 是冻结 v1 仍在引用的兼容文件；`Steam_CDN_Domain`、`Supercell_Domain` 已全部停用，v1 / V2 均已摘除。设计文档补记后两者不受 `dedupe.py` 管理，解释其「已停用且仍冗余」统计（699）与全库 `[已停用-冗余]` 标记数（703）的差额
+
 ## 2026-11-27
 
 - `US_Domain` 补齐 AWS 全球官方域名规则（参考 `v2fly/domain-list-community` `data/aws`，排除中国区 `aws-cn` / `amazonaws-china.com`），统一走 `USNet`：
