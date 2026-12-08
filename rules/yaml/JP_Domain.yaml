@@ -12,6 +12,8 @@ payload:
   - DOMAIN-SUFFIX,dgshen.com
   - DOMAIN-SUFFIX,hotbookzone.com
   - DOMAIN-SUFFIX,moloco.com
+  - DOMAIN-SUFFIX,gcash.com
+  - DOMAIN-KEYWORD,mynt
   - DOMAIN-KEYWORD,csftr
   - DOMAIN-KEYWORD,split
   - DOMAIN-KEYWORD,vbank

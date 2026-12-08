@@ -6,7 +6,5 @@ payload:
   - DOMAIN-KEYWORD,k0eilw
   - DOMAIN-KEYWORD,maya
   - DOMAIN-KEYWORD,ownbank
-  - DOMAIN-SUFFIX,gcash.com
   - DOMAIN,m-gcash-com.s3.ap-southeast-1.amazonaws.com
-  - DOMAIN-KEYWORD,mynt
   - DOMAIN-KEYWORD,globe

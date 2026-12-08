@@ -1,9 +1,9 @@
 # NAME: PH_Domain
-# UPDATED: 2026-12-05
+# UPDATED: 2026-12-07
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 5
-# DOMAIN-KEYWORD: 5
-# TOTAL: 11
+# DOMAIN-SUFFIX: 4
+# DOMAIN-KEYWORD: 4
+# TOTAL: 9
 # 菲律宾本地服务：电子钱包、加密钱包、数字银行、运营商。
 # 供 Openclash-Config 的菲律宾出口组（PHNet，菲律宾住宅 SOCKS5 落地）引用，须排在 US_Domain、JP_Domain 之前（GCash 的 S3 主机否则会被 US_Domain 的 amazonaws.com 截走）；2026-12-05 从 JP_Domain 迁出。
 # 来源不明的条目（csftr、split、vbank、nextbank、tpwallet、tokenpocket、pst.net）经用户确认留在 JP_Domain；.ph / com.ph 通用后缀不加。
@@ -18,10 +18,10 @@ DOMAIN-KEYWORD,k0eilw
 DOMAIN-KEYWORD,maya
 # OwnBank（菲律宾数字银行）
 DOMAIN-KEYWORD,ownbank
-# GCash / Mynt
-# [已停用-范围过宽] DOMAIN-KEYWORD,gcash  ← 会截走巴西 NG.CASH 的 ngcash 域名；改为下面的 GCash 实际域名（Mynt 的 mynt.xyz 由下面的 mynt 覆盖）
-DOMAIN-SUFFIX,gcash.com
+# GCash / Mynt：主站与接口走 JP_Domain，这里只留 S3 主机（移到 JP_Domain 会先被 US_Domain 的 amazonaws.com 截走，且经 PH 节点能连通）
+# [已停用-范围过宽] DOMAIN-KEYWORD,gcash  ← 会截走巴西 NG.CASH 的 ngcash 域名；改用 GCash 实际域名
+# [已停用-分组冲突] DOMAIN-SUFFIX,gcash.com  ← PH-SOCKS-1 连不上 mynt.xyz（2026-12 实测 443 超时，App 无法登录），GCash 主要接口统一走 JP_Domain；代理放行或更换后可恢复
 DOMAIN,m-gcash-com.s3.ap-southeast-1.amazonaws.com
-DOMAIN-KEYWORD,mynt
+# [已停用-分组冲突] DOMAIN-KEYWORD,mynt  ← 同上，PH-SOCKS-1 连不上 mynt.xyz，改走 JP_Domain
 #菲律宾运营商
 DOMAIN-KEYWORD,globe

@@ -6,6 +6,13 @@
 
 ---
 
+## 2026-12-07
+
+- GCash 主站与接口从 `PH_Domain` 移回 `JP_Domain`（用户确认）：`DOMAIN-SUFFIX,gcash.com`、`DOMAIN-KEYWORD,mynt`，`PH_Domain` 中的原条目以 `[已停用-分组冲突]` 注释停用
+  - 依据：GCash App 登录超时；经 PH-SOCKS-1 访问 `mynt.xyz`、`www.mynt.xyz`、`mgs-gw.paas.mynt.xyz` 的 443 端口反复超时，同节点的 `www.gcash.com`、`coins.ph`、`www.maya.ph` 正常；PHNet 临时切到日本节点后接口有响应，App 能登录。推断是住宅代理上游屏蔽了 `mynt.xyz`，尚未向服务商确认
+  - `DOMAIN,m-gcash-com.s3.ap-southeast-1.amazonaws.com` 留在 `PH_Domain`：移到 `JP_Domain` 会先被 `US_Domain` 的 `amazonaws.com` 截走，且经 PH 节点能连通。Coins.ph、Maya、OwnBank、globe 仍走 PHNet
+- `docs/design-notes.md`：「有意保留的例外」补记 GCash，更正 `maya` / `globe` 所在文件，统计更新为 91 个平台、186 个文件、60 个占位空文件
+
 ## 2026-12-05（二）
 
 - 菲律宾规则迁移第二步：Openclash-Config v2.32（`5e1eb72`）已把 `PH_Domain` 排在 `SG_Domain` 之后、`US_Domain` / `JP_Domain` 之前，`JP_Domain` 删除已迁到 `PH_Domain` 的 11 条菲律宾条目及其注释

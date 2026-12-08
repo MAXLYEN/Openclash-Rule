@@ -12,8 +12,8 @@
 
 ```
 rules/
-├── list/     184 个 .list —— 手动维护，唯一数据源
-└── yaml/     184 个 .yaml —— 自动生成，供配置引用
+├── list/     186 个 .list —— 手动维护，唯一数据源
+└── yaml/     186 个 .yaml —— 自动生成，供配置引用
 ```
 
 ### 为什么需要 yaml 版本
@@ -139,7 +139,7 @@ V2 不再引用，只因冻结的 v1 配置仍在引用而保留，**不要删�
 
 ### 域名与 IP 强制成对
 
-**每个平台一律产出 `平台_Domain` 与 `平台_IP` 两个文件，某一侧无规则时也建立占位空文件**，共 90 个平台、184 个文件，其中 59 个为占位空文件（2026-12 统计）。
+**每个平台一律产出 `平台_Domain` 与 `平台_IP` 两个文件，某一侧无规则时也建立占位空文件**，共 91 个平台、186 个文件，其中 60 个为占位空文件（2026-12 统计）。
 
 结构完全可预测：任意平台的域名规则必在 `_Domain`，IP 规则必在 `_IP`，新增规则时无需判断文件是否存在。构建脚本会自动补齐缺失的一侧。
 
@@ -198,12 +198,13 @@ V2 不再引用，只因冻结的 v1 配置仍在引用而保留，**不要删�
 - `Custom_Direct_Domain` 里三类功能性直连，不算「IP 检测站点」：`ipinfo.io`（「Emby 小雅」分节，小雅需要真实出口；截走 `IPCheck_Domain` 的同名规则属预期）；路由器 DDNS 取公网 IP 的 `checkip.dyndns.org`、`checkipv6.dyndns.org`、`ifconfig.co`、`api.myip.com`、`ipapi.co`、`ip6.seeip.org` 与 DDNS 更新接口 `members.3322.org`（不能改走代理，否则 DDNS 会登记代理 IP）；`ip-api.com`（迁自路由器覆写，见下文）
 - `EUNet_Domain` 中交易所 App 抓包得到的推送 / 统计 SDK keyword（`pushsdk`、`pushcloud`、`qq-os`、`we-api`、`mixpanel`、`amplitude`、`onesignal`、`zendesk`、`usertrust` 等）与 `EUNet_IP` 的大段——交易所风控看出口一致性，SDK 流量换出口可能引发异常，不按「跨平台共享服务」拆出（用户 2026-09-24 要求把停用的 `pushsdk` 等改回）。只停用明确的国内基础设施（`volces`、`tobsnssdk`、`log.aliyuncs.com`、`im.qcloud.com`）和纯常见词误伤（`ether`、`engage` 等）
 - MEXC 例外：用户要求 MEXC 全部连接走亚洲出口（2026-09-25），`mexc` / `greentreeone` / `mocortexh` 关键字在 `JP_Domain`（与 `mocortech.com`、`payapptoday.com`、`gotoda.co` 同段）。新发现的 MEXC 域名归 `JP_Domain`，不要放回 EUNet
+- GCash 例外：`gcash.com` 与关键字 `mynt` 在 `JP_Domain`，不随其他菲律宾条目走 `PH_Domain`——菲律宾住宅节点 PH-SOCKS-1 连不上 `mynt.xyz`，GCash 无法登录，改走日本后正常（用户 2026-12-07 确认）。GCash 的 S3 主机仍留在 `PH_Domain`，否则会被 `US_Domain` 的 `amazonaws.com` 截走。代理放行或更换后可恢复
 - `Game_Domain` 的 `anticheatexpert` 与 `Game_IP` 的云厂商 /16——海外腾讯游戏需要；代价是国服游戏的反作弊流量也进 Game Platform
 - `HK_Domain` 的 `mixpanel` / `singular` / `braze`：与 EUNet 同类的 App SDK，走通用的 Proxy 组，影响有限
 - `EUNet_Domain` 的交易所名关键字（`htx`、`bwb`、`bingx`、`blockchain`）与 `OKX_Domain` 的 `okx`：会误伤少量冷门国内站点，但交易所常换镜像域名，收窄有断连风险
 - `HK_Domain` 的 `biya`（BiyaPay）：没有 App 实际域名依据，保留关键字；误伤的 `biyao.com` 在 `Direct_Domain` 里单独直连
 - `SG_IP` 唯一的 `43.128.0.0/16` 被 `Game_IP` 的腾讯云段覆盖——保留 `Game_IP` 大段的代价
-- 仍在使用的服务 keyword：`JP_Domain` 的 `maya` / `globe` / `split`，`HK_Domain` 的 `chie` / `wechat`，`Game_Domain` 的 `telephony`（`fbsbx` 已于 2026-09-26 停用，交由 Meta 一方域名规则）
+- 仍在使用的服务 keyword：`PH_Domain` 的 `maya` / `globe`，`JP_Domain` 的 `split`，`HK_Domain` 的 `chie` / `wechat`，`Game_Domain` 的 `telephony`（`fbsbx` 已于 2026-09-26 停用，交由 Meta 一方域名规则）
 
 收窄某平台规则前，需要有实际域名依据（抓包或连接日志），不要凭推测改端点；没有依据时先问用户。
 
