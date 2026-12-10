@@ -13,6 +13,8 @@ payload:
   - DOMAIN-SUFFIX,jable.tv
   - DOMAIN-SUFFIX,mushroomtrack.com
   - DOMAIN-SUFFIX,hanime1.me
+  - DOMAIN-SUFFIX,akamaized.net
+  - DOMAIN-SUFFIX,fastly-edge.com
   - DOMAIN-SUFFIX,115.com
   - DOMAIN-SUFFIX,115cdn.com
   - DOMAIN-SUFFIX,115cdn.net
