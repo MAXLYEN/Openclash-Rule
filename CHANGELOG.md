@@ -6,6 +6,14 @@
 
 ---
 
+## 2026-12-28
+
+- Stripe 与 Kiro 改走新加坡出口（用户指定：现用新加坡卡和账单地址付款，支付出口与之一致；由 server-inventory 会话转达）。`SG_Domain` 排在 `US_Domain` 之前，Config 不用改
+  - 从 `US_Domain` 迁入 `SG_Domain`：Stripe 与 Link by Stripe（`stripe.com`、`stripe.network`、`stripecdn.com`、`link.com`、`link.co`）、`kiro.dev`；`US_Domain` 原处留迁移说明
+  - 按 [Kiro 官方防火墙域名](https://kiro.dev/docs/privacy-and-security/firewalls) 补 Kiro 专用主机：`DOMAIN-SUFFIX,kiro.aws.dev`（遥测）、`DOMAIN,kiro-prod-us-east-1.auth.us-east-1.amazoncognito.com`（Kiro Web 登录）。与其他 AWS 服务共用的 `q.*.amazonaws.com`、`desktop-release.q.us-east-1.amazonaws.com`、`cognito-identity.us-east-1.amazonaws.com`、`*.awswaf.com`、`*.signin.aws`、`*.awsapps.com`、SSO / OIDC、CloudWatch RUM、`a0.awsstatic.com`、`*.shortbread.aws.dev` 不迁，仍走 USNet
+  - `stripe.uk` 留在 `UK_Domain`：它是 Stripe 英国站，原属用户英国金融分节（curve、monzo 同段）；结账与付款接口在 `stripe.com` 下，已随本次迁到新加坡
+- `docs/ai-coding-routing.md` 把 Kiro 拆成单独一行；`docs/design-notes.md`「有意保留的例外」补记 Stripe / Kiro
+
 ## 2026-12-07
 
 - GCash 主站与接口从 `PH_Domain` 移回 `JP_Domain`（用户确认）：`DOMAIN-SUFFIX,gcash.com`、`DOMAIN-KEYWORD,mynt`，`PH_Domain` 中的原条目以 `[已停用-分组冲突]` 注释停用

@@ -44,11 +44,6 @@ payload:
   - DOMAIN-KEYWORD,kalshi
   - DOMAIN-KEYWORD,bitpay
   - DOMAIN-KEYWORD,westernunion
-  - DOMAIN-SUFFIX,stripe.com
-  - DOMAIN-SUFFIX,stripe.network
-  - DOMAIN-SUFFIX,stripecdn.com
-  - DOMAIN-SUFFIX,link.com
-  - DOMAIN-SUFFIX,link.co
   - DOMAIN-SUFFIX,squareup.com
   - DOMAIN-SUFFIX,square.site
   - DOMAIN-SUFFIX,paddle.com
@@ -178,7 +173,6 @@ payload:
   - DOMAIN-SUFFIX,all-hands.dev
   - DOMAIN-SUFFIX,aider.chat
   - DOMAIN-SUFFIX,qodo.ai
-  - DOMAIN-SUFFIX,kiro.dev
   - DOMAIN-SUFFIX,qoder.com
   - DOMAIN-SUFFIX,zed.dev
   - DOMAIN-SUFFIX,warp.dev

@@ -9,6 +9,14 @@ payload:
   - DOMAIN-KEYWORD,cloudauth-device
   - DOMAIN-KEYWORD,edgeone
   - DOMAIN-KEYWORD,harvestsharp
+  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,stripe.network
+  - DOMAIN-SUFFIX,stripecdn.com
+  - DOMAIN-SUFFIX,link.com
+  - DOMAIN-SUFFIX,link.co
+  - DOMAIN-SUFFIX,kiro.dev
+  - DOMAIN-SUFFIX,kiro.aws.dev
+  - DOMAIN,kiro-prod-us-east-1.auth.us-east-1.amazoncognito.com
   - DOMAIN-SUFFIX,plasma.to
   - DOMAIN-SUFFIX,plasma.org
   - DOMAIN-KEYWORD,bigpay

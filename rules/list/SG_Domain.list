@@ -1,9 +1,9 @@
 # NAME: SG_Domain
-# UPDATED: 2026-09-27
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 30
+# UPDATED: 2026-12-28
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 37
 # DOMAIN-KEYWORD: 30
-# TOTAL: 61
+# TOTAL: 69
 #亚洲-新加坡分流
 #实体金融
 DOMAIN-KEYWORD,ocbc
@@ -18,6 +18,18 @@ DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
 DOMAIN-KEYWORD,cloudauth-device
 DOMAIN-KEYWORD,edgeone
 DOMAIN-KEYWORD,harvestsharp
+# 支付与订阅：用户用新加坡卡和账单地址付款，支付出口与之一致（2026-12-28 从 US_Domain 迁入）
+# Stripe 与 Link by Stripe（link.com / link.co）；stripe.uk 属英国金融分节，仍在 UK_Domain
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,link.com
+DOMAIN-SUFFIX,link.co
+# Kiro 专用主机（官方防火墙清单 kiro.dev/docs/privacy-and-security/firewalls）；订阅付款走上面的 Stripe
+# 与其他 AWS 服务共用的 q.*.amazonaws.com、cognito-identity、awswaf.com、signin.aws、awsapps.com、SSO / OIDC 等不迁，仍由 US_Domain 命中
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kiro.aws.dev
+DOMAIN,kiro-prod-us-east-1.auth.us-east-1.amazoncognito.com
 #Plasma 稳定币公链（XPL），官方文档在 plasma.to/docs
 DOMAIN-SUFFIX,plasma.to
 # plasma.to 已跳转至 plasma.org；Plasma One 卡也使用新主域

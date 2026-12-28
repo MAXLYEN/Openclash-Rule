@@ -1,9 +1,9 @@
 # NAME: US_Domain
-# UPDATED: 2026-11-27
+# UPDATED: 2026-12-28
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 214
+# DOMAIN-SUFFIX: 208
 # DOMAIN-KEYWORD: 25
-# TOTAL: 243
+# TOTAL: 237
 #美洲分流
 #娱乐生活
 # [已停用-范围过宽] DOMAIN-KEYWORD,tubi  ← 会命中 tubiaoxiu.com 等；改为上游 v2fly tubi 列表的域名
@@ -68,12 +68,7 @@ DOMAIN-KEYWORD,kalshi
 DOMAIN-KEYWORD,bitpay
 DOMAIN-KEYWORD,westernunion
 # 支付中转 / 支付网关 / 一键支付 / 收单平台
-# Stripe 与 Link by Stripe（stripe.uk 保留在 UK_Domain）
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,stripe.network
-DOMAIN-SUFFIX,stripecdn.com
-DOMAIN-SUFFIX,link.com
-DOMAIN-SUFFIX,link.co
+# Stripe 与 Link by Stripe 已于 2026-12-28 迁至 SG_Domain（用户用新加坡卡和账单地址付款）；stripe.uk 仍在 UK_Domain
 # Square / Block 商户结账与支付
 DOMAIN-SUFFIX,squareup.com
 DOMAIN-SUFFIX,square.site
@@ -237,7 +232,7 @@ DOMAIN-SUFFIX,openhands.dev
 DOMAIN-SUFFIX,all-hands.dev
 DOMAIN-SUFFIX,aider.chat
 DOMAIN-SUFFIX,qodo.ai
-DOMAIN-SUFFIX,kiro.dev
+# kiro.dev 已于 2026-12-28 迁至 SG_Domain；Kiro 与其他 AWS 服务共用的端点（q.*.amazonaws.com 等）仍由本文件的 AWS 规则命中
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,zed.dev
 DOMAIN-SUFFIX,warp.dev
